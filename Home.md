@@ -4,4 +4,5 @@ inroad will be a platform for easily creating adventures based on things around 
 
 ## Initial Implemenation
 ### Nova Scotia Adventures
+Find Adventures Around Nova Scotia. Both historic or park based locations.
 [Nova Scotia Adventures](http://novascotiaadventures-annotator.rhcloud.com)
